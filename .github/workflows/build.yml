@@ -19,9 +19,7 @@ jobs:
           gradle-version: 8.7
       - name: Unpack source
         run: |
-          f=$(ls -1 *.tar.gz | sort -V | tail -1)
-          echo "unpacking $f"
-          tar xzf "$f"
+          tar xzf 1-src.tar.gz
       - name: Keystore
         env:
           KS_B64: ${{ secrets.KS_B64 }}
