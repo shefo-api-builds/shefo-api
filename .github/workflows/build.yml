@@ -19,7 +19,7 @@ jobs:
           gradle-version: 8.7
       - name: Unpack source
         run: |
-          f=$(git log -1 --name-only --pretty=format: -- '*.tar.gz' | head -1)
+          f=3-3-src.tar.gz
           echo "unpacking $f"
           tar xzf "$f"
       - name: Keystore
